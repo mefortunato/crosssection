@@ -27,7 +27,9 @@ node tests/browser.mjs /tmp/shots            # the same, saving screenshots
 
 ## Deploy it
 
-Copy these to any static host: `index.html`, `icon.svg`, `src/`, `fonts/`, `data/`. All paths are relative, so a subfolder works. Nothing is sent anywhere: progress stays in the browser's `localStorage`.
+**GitHub Pages:** `.github/workflows/deploy.yml` tests and publishes the site on every push to `main`, or by hand from the Actions tab. It needs one setting, once: in the repository, open Settings > Pages and set Source to "GitHub Actions". The site is then at `https://mefortunato.github.io/crosssection/`.
+
+**Anywhere else:** copy these to any static host: `index.html`, `icon.svg`, `src/`, `fonts/`, `data/`. All paths are relative, so a subfolder works. Nothing is sent anywhere: progress stays in the browser's `localStorage`.
 
 ## How it plays
 
