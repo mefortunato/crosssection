@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cross Section</title>
+<meta name="claude:search" content="Cross Section is a daily puzzle game. The player picks traits such as age, job or housing to narrow the US population to a group that is exactly 1% of Americans, and decides when to stop. A field of 10,000 orange points thins with each pick. Uses 2024 American Community Survey data.">
+<meta name="description" content="A daily puzzle. Pick traits to build a group that is exactly 1% of Americans.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f4f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f100f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>Cross Section</h1>
+    <span id="edition"></span>
+    <button type="button" id="open-stats">Stats</button>
+    <button type="button" id="open-help">Rules</button>
+  </header>
+  <main id="game" aria-busy="true">
+    <section class="readout" aria-label="Your group">
+      <p class="big" id="share">100%</p>
+      <p class="need" id="need"></p>
+    </section>
+    <div class="plot" aria-hidden="true">
+      <canvas id="field"></canvas>
+      <div class="ruler" id="ruler"></div>
+    </div>
+    <section class="play" id="play" aria-label="Pick a trait"></section>
+    <section class="result" id="result" hidden></section>
+  </main>
+  <p id="live" class="sr" aria-live="polite"></p>
+</div>
+
+<dialog id="help" aria-labelledby="help-t">
+  <h2 id="help-t">Build a group that is exactly 1% of Americans</h2>
+  <ol>
+    <li>Pick one of three traits. Your group shrinks to the people who have it, as well as every trait you picked before.</li>
+    <li>Each trait shows its share of <b>all Americans</b>. Its share of <b>your group</b> can be very different: that is the puzzle.</li>
+    <li>Stop whenever you like. You get 100 points at 1%, and lose 50 for each doubling or halving away from it. You cannot go back.</li>
+  </ol>
+  <p>There are up to six rounds. Going under 1% ends the game.</p>
+  <button type="button" class="solid" data-close>Play</button>
+  <details>
+    <summary>About the numbers</summary>
+    <p>“Americans” means everyone living in the United States in 2024, children included: 340.1 million people in all 50 states and Washington, D.C.</p>
+    <p>Every share comes from anonymous records of 3.4 million people in the 2024 American Community Survey, weighted as the Census Bureau instructs. These are survey estimates. For a group near 1%, the 90% margin of error is about 0.02 points. Groups with fewer than 500 records get no figure.</p>
+    <p>A job, hours or commute trait means the person had a job when surveyed. “Household” traits describe the home a person lives in, so children count too. People in dorms, prisons, nursing homes and similar places count as Americans but have no household traits.</p>
+    <p>Source: U.S. Census Bureau, 2024 American Community Survey 1-year Public Use Microdata Sample. This game is not endorsed or certified by the Census Bureau.</p>
+  </details>
+</dialog>
+<dialog id="stats" aria-labelledby="stats-t">
+  <h2 id="stats-t">Your dailies</h2>
+  <div id="stats-body"></div>
+  <button type="button" class="solid" data-close>Close</button>
+</dialog>
+<noscript>Cross Section needs JavaScript.</noscript>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "cross-section",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test tests/core.test.mjs tests/data.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  }
+}
