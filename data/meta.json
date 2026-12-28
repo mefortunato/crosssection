@@ -1,0 +1,1201 @@
+{
+"source": "U.S. Census Bureau, 2024 American Community Survey 1-year PUMS",
+"population": 340110990,
+"rounds": 6,
+"daily": 1461,
+"practice": 400,
+"chunk": 60,
+"minRecords": 500,
+"traits": [
+[
+"age_u5",
+"Is under 5",
+0.053822
+],
+[
+"age_u10",
+"Is under 10",
+0.11207
+],
+[
+"age_u18",
+"Is under 18",
+0.21425
+],
+[
+"age_5_17",
+"Is aged 5 to 17",
+0.16043
+],
+[
+"age_teen",
+"Is a teenager, 13 to 19",
+0.091334
+],
+[
+"age_18_24",
+"Is aged 18 to 24",
+0.092051
+],
+[
+"age_20s",
+"Is in their 20s",
+0.13095
+],
+[
+"age_30s",
+"Is in their 30s",
+0.13881
+],
+[
+"age_40s",
+"Is in their 40s",
+0.12679
+],
+[
+"age_50s",
+"Is in their 50s",
+0.11876
+],
+[
+"age_60s",
+"Is in their 60s",
+0.12073
+],
+[
+"age_70s",
+"Is in their 70s",
+0.082898
+],
+[
+"age_25_34",
+"Is aged 25 to 34",
+0.13559
+],
+[
+"age_35_44",
+"Is aged 35 to 44",
+0.13557
+],
+[
+"age_45_64",
+"Is aged 45 to 64",
+0.24246
+],
+[
+"age_65p",
+"Is 65 or older",
+0.18008
+],
+[
+"age_75p",
+"Is 75 or older",
+0.075404
+],
+[
+"age_80p",
+"Is 80 or older",
+0.040271
+],
+[
+"age_50p",
+"Is 50 or older",
+0.36266
+],
+[
+"age_u30",
+"Is under 30",
+0.37175
+],
+[
+"age_18_49",
+"Is aged 18 to 49",
+0.42309
+],
+[
+"age_40p",
+"Is 40 or older",
+0.48945
+],
+[
+"age_u40",
+"Is under 40",
+0.51055
+],
+[
+"age_30_59",
+"Is aged 30 to 59",
+0.38436
+],
+[
+"age_25_54",
+"Is aged 25 to 54",
+0.39116
+],
+[
+"st_6",
+"Lives in California",
+0.11594
+],
+[
+"st_48",
+"Lives in Texas",
+0.092002
+],
+[
+"st_12",
+"Lives in Florida",
+0.068719
+],
+[
+"st_36",
+"Lives in New York",
+0.058414
+],
+[
+"st_42",
+"Lives in Pennsylvania",
+0.038454
+],
+[
+"st_17",
+"Lives in Illinois",
+0.037371
+],
+[
+"st_39",
+"Lives in Ohio",
+0.034939
+],
+[
+"st_13",
+"Lives in Georgia",
+0.032874
+],
+[
+"st_37",
+"Lives in North Carolina",
+0.032478
+],
+[
+"st_26",
+"Lives in Michigan",
+0.029815
+],
+[
+"st_34",
+"Lives in New Jersey",
+0.027935
+],
+[
+"st_51",
+"Lives in Virginia",
+0.025907
+],
+[
+"st_53",
+"Lives in Washington",
+0.023399
+],
+[
+"st_4",
+"Lives in Arizona",
+0.022294
+],
+[
+"st_25",
+"Lives in Massachusetts",
+0.020982
+],
+[
+"st_47",
+"Lives in Tennessee",
+0.021251
+],
+[
+"pl_ne",
+"Lives in New England",
+0.045238
+],
+[
+"pl_midatl",
+"Lives in New York, New Jersey or Pennsylvania",
+0.1248
+],
+[
+"pl_mtn",
+"Lives in the Mountain states, Montana to Arizona",
+0.076939
+],
+[
+"pl_plains",
+"Lives in the Plains states, North Dakota to Missouri",
+0.064618
+],
+[
+"pl_lakes",
+"Lives in Ohio, Michigan, Indiana, Illinois or Wisconsin",
+0.14001
+],
+[
+"pl_pac",
+"Lives in a state on the Pacific",
+0.15833
+],
+[
+"pl_gulf",
+"Lives in a state on the Gulf coast",
+0.19806
+],
+[
+"pl_mex",
+"Lives in a state on the Mexican border",
+0.2365
+],
+[
+"pl_midw",
+"Lives in the Midwest",
+0.20463
+],
+[
+"pl_west",
+"Lives in the West",
+0.23526
+],
+[
+"pl_neast",
+"Lives in the Northeast",
+0.17004
+],
+[
+"pl_south",
+"Lives in the South",
+0.39007
+],
+[
+"pl_big4",
+"Lives in California, Texas, Florida or New York",
+0.33507
+],
+[
+"pl_top10",
+"Lives in one of the 10 most populous states",
+0.541
+],
+[
+"pl_low25",
+"Lives in one of the 25 least populous states",
+0.16116
+],
+[
+"pl_atl",
+"Lives in a state on the Atlantic, Maine to Florida",
+0.32728
+],
+[
+"pl_inland",
+"Lives in a state with no ocean or Gulf coast",
+0.383
+],
+[
+"pl_carol",
+"Lives in North or South Carolina",
+0.048587
+],
+[
+"sex_f",
+"Is female",
+0.5053
+],
+[
+"sex_m",
+"Is male",
+0.4947
+],
+[
+"mar_now",
+"Is married",
+0.39508
+],
+[
+"mar_div",
+"Is divorced",
+0.084992
+],
+[
+"mar_wid",
+"Is widowed",
+0.04504
+],
+[
+"mar_nev",
+"Is 15 or older and has never married",
+0.28689
+],
+[
+"mar_nev30",
+"Is 30 or older and has never married",
+0.11763
+],
+[
+"mar_twice",
+"Has been married two or more times",
+0.12631
+],
+[
+"mar_ever",
+"Has ever been married",
+0.53817
+],
+[
+"hh_1",
+"Lives alone",
+0.11275
+],
+[
+"hh_2",
+"Lives in a two-person household",
+0.2689
+],
+[
+"hh_3",
+"Lives in a three-person household",
+0.1845
+],
+[
+"hh_4",
+"Lives in a four-person household",
+0.19584
+],
+[
+"hh_5p",
+"Lives with four or more other people",
+0.21335
+],
+[
+"hh_6p",
+"Lives with five or more other people",
+0.099511
+],
+[
+"hh_4p",
+"Lives with three or more other people",
+0.40919
+],
+[
+"hh_multi",
+"Lives in a home with three or more generations",
+0.080453
+],
+[
+"hh_65",
+"Shares a home with someone 65 or older",
+0.18843
+],
+[
+"hh_nokid",
+"Lives in a home with no children under 18",
+0.51315
+],
+[
+"hh_u6",
+"Lives in a home with a child under 6",
+0.20065
+],
+[
+"hh_kidadult",
+"Is an adult in a home with a child under 18",
+0.2484
+],
+[
+"hh_teen",
+"Lives in a home with a child aged 6 to 17",
+0.37502
+],
+[
+"hh_cohab",
+"Lives in the home of an unmarried couple",
+0.082595
+],
+[
+"rel_parent",
+"Is an adult living in a parent’s home",
+0.089352
+],
+[
+"rel_parent25",
+"Is 25 or older and lives in a parent’s home",
+0.044019
+],
+[
+"ed_ba",
+"Has a bachelor’s degree or higher",
+0.26877
+],
+[
+"ed_baonly",
+"Has a bachelor’s as their highest degree",
+0.16533
+],
+[
+"ed_grad",
+"Has a graduate or professional degree",
+0.10344
+],
+[
+"ed_ma",
+"Has a master’s as their highest degree",
+0.074248
+],
+[
+"ed_doc",
+"Has a doctorate or a professional degree",
+0.029194
+],
+[
+"ed_hs",
+"Finished high school and went no further",
+0.21353
+],
+[
+"ed_some",
+"Has some college but no degree",
+0.15754
+],
+[
+"ed_aa",
+"Has an associate’s as their highest degree",
+0.066588
+],
+[
+"ed_noba25",
+"Is 25 or older without a bachelor’s degree",
+0.43756
+],
+[
+"ed_col",
+"Has attended college, with or without a degree",
+0.4929
+],
+[
+"ed_hs25",
+"Is 25 or older and never attended college",
+0.24823
+],
+[
+"sch_any",
+"Is enrolled in school or college",
+0.23808
+],
+[
+"sch_col",
+"Is enrolled in college or graduate school",
+0.064098
+],
+[
+"sch_priv",
+"Attends private school or college, or is homeschooled",
+0.043533
+],
+[
+"sch_hs",
+"Is in high school",
+0.051943
+],
+[
+"sch_k8",
+"Is in kindergarten to eighth grade",
+0.108
+],
+[
+"fod_bus",
+"Has a bachelor’s degree in business",
+0.055697
+],
+[
+"fod_edu",
+"Has a bachelor’s degree in education",
+0.029574
+],
+[
+"fod_eng",
+"Has a bachelor’s degree in engineering",
+0.024896
+],
+[
+"fod_soc",
+"Has a bachelor’s degree in social science",
+0.021694
+],
+[
+"fod_heal",
+"Has a bachelor’s degree in a health field",
+0.024017
+],
+[
+"wk_emp",
+"Has a job",
+0.49587
+],
+[
+"wk_nilf",
+"Is 16 or older, not working or looking for work",
+0.29264
+],
+[
+"wk_nilf_u65",
+"Is 25 to 64, not working or looking for work",
+0.1007
+],
+[
+"job_mgr",
+"Works as a manager",
+0.058063
+],
+[
+"job_exec",
+"Works in management, business or finance",
+0.088662
+],
+[
+"job_stem",
+"Works in computing, engineering or science",
+0.037423
+],
+[
+"job_edu",
+"Works as a teacher or in another education job",
+0.030999
+],
+[
+"job_med",
+"Works as a health professional or technician",
+0.032471
+],
+[
+"job_food",
+"Works in a food preparation or serving job",
+0.025914
+],
+[
+"job_sale",
+"Works in a sales job",
+0.043346
+],
+[
+"job_off",
+"Works in an office or administrative job",
+0.050456
+],
+[
+"job_con",
+"Works in construction or extraction",
+0.0235
+],
+[
+"job_prod",
+"Works in a production job, such as machinist",
+0.025012
+],
+[
+"job_trn",
+"Works in transportation or moving materials",
+0.03723
+],
+[
+"job_ihc",
+"Works in the health care industry",
+0.058975
+],
+[
+"job_ik12",
+"Works at an elementary or secondary school",
+0.029951
+],
+[
+"job_ihos",
+"Works at a hospital",
+0.024218
+],
+[
+"job_iret",
+"Works in retail trade",
+0.052252
+],
+[
+"job_icon",
+"Works in the construction industry",
+0.034049
+],
+[
+"job_imfg",
+"Works in manufacturing",
+0.047314
+],
+[
+"job_irest",
+"Works at a restaurant or bar",
+0.028699
+],
+[
+"job_ipub",
+"Works in public administration",
+0.023148
+],
+[
+"job_iwar",
+"Works in transportation or warehousing",
+0.024745
+],
+[
+"job_ifin",
+"Works in finance or insurance",
+0.023409
+],
+[
+"job_ipro",
+"Works in professional or technical services",
+0.042137
+],
+[
+"cow_self",
+"Is self-employed",
+0.048896
+],
+[
+"cow_gov",
+"Works for a government",
+0.075583
+],
+[
+"cow_loc",
+"Works for a local government",
+0.037628
+],
+[
+"cow_npo",
+"Works for a private nonprofit",
+0.044786
+],
+[
+"cow_priv",
+"Works for a private for-profit company",
+0.32567
+],
+[
+"hr_50",
+"Usually works 50 or more hours a week",
+0.073396
+],
+[
+"hr_60",
+"Usually works 60 or more hours a week",
+0.027082
+],
+[
+"hr_40",
+"Usually works exactly 40 hours a week",
+0.24885
+],
+[
+"hr_ft",
+"Usually works 35 or more hours a week",
+0.39267
+],
+[
+"hr_41",
+"Usually works more than 40 hours a week",
+0.11249
+],
+[
+"hr_pt",
+"Usually works under 35 hours a week",
+0.1032
+],
+[
+"hr_20",
+"Usually works 20 hours a week or less",
+0.05331
+],
+[
+"com_home",
+"Usually works from home",
+0.064825
+],
+[
+"com_solo",
+"Usually drives to work alone",
+0.33673
+],
+[
+"com_pool",
+"Usually carpools to work",
+0.044637
+],
+[
+"com_45",
+"Commutes 45 minutes or more each way",
+0.074201
+],
+[
+"com_60",
+"Commutes an hour or more each way",
+0.039217
+],
+[
+"com_10",
+"Commutes under 10 minutes each way",
+0.051396
+],
+[
+"com_20",
+"Commutes under 20 minutes each way",
+0.1695
+],
+[
+"com_30",
+"Commutes 30 minutes or more each way",
+0.16321
+],
+[
+"com_15",
+"Commutes 15 minutes or more each way",
+0.31543
+],
+[
+"dep_6",
+"Leaves for work between midnight and 6 a.m.",
+0.060255
+],
+[
+"dep_5",
+"Leaves for work between midnight and 5 a.m.",
+0.023058
+],
+[
+"dep_7",
+"Leaves for work between 7 and 8 a.m.",
+0.11068
+],
+[
+"dep_8",
+"Leaves for work between midnight and 8 a.m.",
+0.2468
+],
+[
+"dep_9",
+"Leaves for work between 9 a.m. and midnight",
+0.10207
+],
+[
+"dep_12",
+"Leaves for work between noon and midnight",
+0.053445
+],
+[
+"inc_100",
+"Has a personal income of $100,000 or more",
+0.11883
+],
+[
+"inc_150",
+"Has a personal income of $150,000 or more",
+0.055484
+],
+[
+"inc_200",
+"Has a personal income of $200,000 or more",
+0.031055
+],
+[
+"inc_75",
+"Has a personal income of $75,000 or more",
+0.18828
+],
+[
+"inc_50",
+"Has a personal income of $50,000 or more",
+0.31139
+],
+[
+"inc_25",
+"Has a personal income of $25,000 or more",
+0.49269
+],
+[
+"inc_50_75",
+"Has a personal income of $50,000 to $75,000",
+0.12311
+],
+[
+"inc_25_50",
+"Has a personal income of $25,000 to $50,000",
+0.1813
+],
+[
+"inc_u25",
+"Is 25 or older with a personal income under $25,000",
+0.22804
+],
+[
+"hinc_100",
+"Has household income of $100,000 or more",
+0.48718
+],
+[
+"hinc_150",
+"Has household income of $150,000 or more",
+0.29149
+],
+[
+"hinc_200",
+"Has household income of $200,000 or more",
+0.17532
+],
+[
+"hinc_250",
+"Has household income of $250,000 or more",
+0.10876
+],
+[
+"hinc_u50",
+"Has household income under $50,000",
+0.22305
+],
+[
+"hinc_50_100",
+"Has household income of $50,000 to $100,000",
+0.26511
+],
+[
+"ret_ss",
+"Receives Social Security income",
+0.16896
+],
+[
+"ret_pen",
+"Receives a pension or other retirement income",
+0.114
+],
+[
+"ret_int",
+"Has interest, dividend or rental income",
+0.09197
+],
+[
+"ins_care",
+"Is covered by Medicare",
+0.1911
+],
+[
+"ins_emp",
+"Has health insurance through an employer or union",
+0.54005
+],
+[
+"ins_own",
+"Has health insurance bought directly from an insurer",
+0.14016
+],
+[
+"ins_mil",
+"Is covered by TRICARE or other military health care",
+0.031083
+],
+[
+"ten_rent",
+"Lives in a rented home",
+0.2922
+],
+[
+"ten_mort",
+"Lives in a home owned with a mortgage or loan",
+0.43778
+],
+[
+"ten_free",
+"Lives in a home owned free and clear",
+0.2317
+],
+[
+"ten_own",
+"Lives in a home someone there owns",
+0.66948
+],
+[
+"bld_det",
+"Lives in a detached house",
+0.66321
+],
+[
+"bld_att",
+"Lives in a townhouse or other attached house",
+0.061789
+],
+[
+"bld_apt",
+"Lives in an apartment",
+0.20057
+],
+[
+"bld_50",
+"Lives in a building with 50 or more apartments",
+0.044275
+],
+[
+"bld_20",
+"Lives in a building with 20 or more apartments",
+0.070644
+],
+[
+"bld_mob",
+"Lives in a mobile home",
+0.048696
+],
+[
+"bld_24",
+"Lives in a building with two to four apartments",
+0.06397
+],
+[
+"bld_share",
+"Lives in a townhouse, apartment or other attached home",
+0.26236
+],
+[
+"yr_40",
+"Lives in a home built before 1940",
+0.10445
+],
+[
+"yr_60",
+"Lives in a home built before 1960",
+0.23363
+],
+[
+"yr_70s",
+"Lives in a home built in the 1970s",
+0.12928
+],
+[
+"yr_90s",
+"Lives in a home built in the 1990s",
+0.11873
+],
+[
+"yr_10",
+"Lives in a home built since 2010",
+0.14035
+],
+[
+"yr_20",
+"Lives in a home built since 2020",
+0.040993
+],
+[
+"yr_00",
+"Lives in a home built since 2000",
+0.28266
+],
+[
+"yr_80",
+"Lives in a home built before 1980",
+0.45557
+],
+[
+"bd_5",
+"Lives in a home with five or more bedrooms",
+0.076863
+],
+[
+"bd_4",
+"Lives in a home with exactly four bedrooms",
+0.23141
+],
+[
+"bd_2",
+"Lives in a home with exactly two bedrooms",
+0.19525
+],
+[
+"bd_1",
+"Lives in a one-bedroom home or a studio",
+0.075348
+],
+[
+"bd_3",
+"Lives in a home with exactly three bedrooms",
+0.39646
+],
+[
+"bd_4p",
+"Lives in a home with four or more bedrooms",
+0.30828
+],
+[
+"mv_1",
+"Household moved into its home in the past year",
+0.10978
+],
+[
+"mv_20",
+"Household moved in 20 or more years ago",
+0.20356
+],
+[
+"mv_30",
+"Household moved in 30 or more years ago",
+0.092267
+],
+[
+"mv_10",
+"Household moved in 10 to 19 years ago",
+0.1809
+],
+[
+"mv_10p",
+"Household moved in 10 or more years ago",
+0.38446
+],
+[
+"mv_u5",
+"Household moved in less than five years ago",
+0.39046
+],
+[
+"val_1m",
+"Lives in an owned home worth $1 million or more",
+0.059515
+],
+[
+"val_500",
+"Lives in an owned home worth $500,000 or more",
+0.23252
+],
+[
+"val_300",
+"Lives in an owned home worth $300,000 or more",
+0.42142
+],
+[
+"val_u200",
+"Lives in an owned home worth under $200,000",
+0.14071
+],
+[
+"rent_2k",
+"Lives in a home rented for $2,000 or more a month",
+0.074472
+],
+[
+"rent_1k",
+"Lives in a home rented for under $1,000 a month",
+0.085536
+],
+[
+"veh_0",
+"Lives in a household with no vehicle",
+0.060094
+],
+[
+"veh_1",
+"Lives in a household with one vehicle",
+0.22975
+],
+[
+"veh_2",
+"Lives in a household with two vehicles",
+0.38397
+],
+[
+"veh_3p",
+"Lives in a household with three or more vehicles",
+0.30152
+],
+[
+"veh_01",
+"Lives in a household with one vehicle or none",
+0.28984
+],
+[
+"veh_4p",
+"Lives in a household with four or more vehicles",
+0.1177
+],
+[
+"heat_gas",
+"Lives in a home heated by utility gas",
+0.46819
+],
+[
+"heat_el",
+"Lives in a home heated by electricity",
+0.39351
+],
+[
+"heat_prop",
+"Lives in a home heated by propane or bottled gas",
+0.044964
+],
+[
+"heat_oil",
+"Lives in a home heated by fuel oil or kerosene",
+0.033834
+],
+[
+"lot_1",
+"Lives in a house on an acre or more",
+0.15554
+],
+[
+"lot_10",
+"Lives in a house on 10 acres or more",
+0.032901
+],
+[
+"el_200",
+"Has household electric bills of $200 or more a month",
+0.43067
+],
+[
+"el_300",
+"Has household electric bills of $300 or more a month",
+0.20396
+],
+[
+"dev_nopc",
+"Lives in a home with no laptop or desktop computer",
+0.15214
+],
+[
+"dev_notab",
+"Lives in a home with no tablet computer",
+0.26861
+],
+[
+"mig_any",
+"Lived at a different address a year ago",
+0.11622
+],
+[
+"mig_st",
+"Lived in a different state a year ago",
+0.020947
+],
+[
+"born_here",
+"Lives in the state where they were born",
+0.56498
+],
+[
+"born_else",
+"Was born in a different state than they live in",
+0.2699
+],
+[
+"vet",
+"Served on active duty in the past",
+0.046285
+]
+]
+}

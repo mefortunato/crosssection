@@ -95,8 +95,8 @@ export function beaten(puzzle, points) {
 export function strongestLink(list) {
   let top = null, size = 0.18; // below this the difference is not worth a sentence
   for (const s of list.slice(1)) {
-    if (!(s.after > 0)) continue;
-    const d = Math.abs(Math.log(s.kept / s.share));
+    // A trait that emptied the group is the strongest link of all.
+    const d = Math.abs(Math.log(Math.max(s.kept, 1e-6) / s.share));
     if (d > size) { size = d; top = s; }
   }
   return top;

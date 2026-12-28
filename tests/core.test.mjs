@@ -47,6 +47,7 @@ test("percentile, best route and strongest link", () => {
   assert.deepEqual(c.beaten(p, 99), { all: 6, percent: 83 });
   assert.equal(c.strongestLink([{ share: 0.1, kept: 0.1, after: 0.1 }, { share: 0.2, kept: 0.21, after: 0.02 }]), null);
   assert.equal(c.strongestLink([{ share: 0.1, kept: 0.1, after: 0.1 }, { id: "x", share: 0.1, kept: 0.5, after: 0.05 }]).id, "x");
+  assert.equal(c.strongestLink([{ share: 0.4, kept: 0.4, after: 0.4 }, { id: "none", share: 0.29, kept: 0, after: 0 }]).id, "none");
 });
 test("shared text names no trait", () => {
   const p = c.unpack(get(3), meta.traits), path = c.bestLine(p), t = c.shareText({ title: "Cross Section No. 3", puzzle: p, path, url: "" });

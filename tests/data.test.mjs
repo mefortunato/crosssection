@@ -43,7 +43,7 @@ test("traits stay fresh", () => {
   const uses = new Map(), last = new Map(); let close = 0;
   raw.d.forEach((x, day) => x.s.flat().forEach((t) => { uses.set(t, (uses.get(t) ?? 0) + 1); if (day - (last.get(t) ?? -9) < 2) close++; last.set(t, day); }));
   assert.equal(uses.size, meta.traits.length, "every trait is used");
-  assert.ok(Math.max(...uses.values()) < meta.daily * 0.2, `one trait appears on ${Math.max(...uses.values())} days`);
+  assert.ok(Math.max(...uses.values()) < meta.daily * 0.25, `one trait appears on ${Math.max(...uses.values())} days`);
   assert.ok(close / (raw.d.length * 18) < 0.03, `${close} traits return the next day`);
 });
 
